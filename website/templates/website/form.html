@@ -1,0 +1,21 @@
+<!Doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Novo Funcionário</title>
+</head>
+<body>
+
+    <h1>Criar Funcionário</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Salvar</button>
+    </form>
+
+    <br>
+    <a href="/funcionarios/">Voltar para lista</a>
+
+</body>
+</html>
